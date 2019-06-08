@@ -7,7 +7,7 @@
 # Reference
 - [Introduction](https://github.com/groupylang/mGroupy/wiki/Introduction)
   - [Policy](https://github.com/groupylang/mGroupy/wiki/Introduction#Policy)
-  - [Notation](https://github.com/groupylang/mGroupy/wiki/Introduction#Natation)
+  - [Notation](https://github.com/groupylang/mGroupy/wiki/Introduction#Notation)
 - [Lexical Analysis](https://github.com/groupylang/mGroupy/wiki/Lexical-Analysis)
   - [Comments](https://github.com/groupylang/mGroupy/wiki/Lexical-Analysis#Comments)
   - [Keywords](https://github.com/groupylang/mGroupy/wiki/Lexical-Analysis#Keywords)
