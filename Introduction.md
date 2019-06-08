@@ -11,4 +11,10 @@ simple and friendly
 | constants  | UPPERCASE & snake_case |
 | variables  | lowercase & snake_case |
 | annotation | @annotation            |
-
+# Contents
+flowchart of processing mGroupy programs
+0. .grp file
+1. flex [Lexical Analysis](https://github.com/groupylang/mGroupy/wiki/Lexical Analysis)
+2. bison [Syntax-Analysis](https://github.com/groupylang/mGroupy/wiki/Syntax-Analysis)
+3. main() []
+4. LLVM [LLVM](https://github.com/groupylang/mGroupy/wiki/LLVM)
