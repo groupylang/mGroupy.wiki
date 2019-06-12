@@ -11,10 +11,13 @@ simple and friendly
 | constants  | UPPERCASE & snake_case |
 | variables  | lowercase & snake_case |
 | annotation | @annotation            |
+# Dictionary
+| word | meaning |
+|:-:|:-:|
+| IR | Intermediate Representation |
+| AST | Abstract Syntax Tree |
 # Contents
-flowchart of processing mGroupy programs
-(Intermediate Representation)
-(Abstract Syntax Tree)
+flowchart of processing mGroupy programs  
 // .grp file
 1. [Bundler](https://github.com/groupylang/mGroupy/wiki/Introduction#Contents#Bundler)
 2. [Reformer](https://github.com/groupylang/mGroupy/wiki/Introduction#Contents#Reformer)
