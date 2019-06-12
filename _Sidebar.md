@@ -4,6 +4,7 @@
     - Sections
 # Home
 - [Home](https://github.com/groupylang/mGroupy/wiki)
+- [Build](https://github.com/groupylang/mGroupy/wiki/Build)
 # Reference
 - [Introduction](https://github.com/groupylang/mGroupy/wiki/Introduction)
   - [Policy](https://github.com/groupylang/mGroupy/wiki/Introduction#Policy)
