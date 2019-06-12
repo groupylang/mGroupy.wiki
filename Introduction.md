@@ -13,8 +13,28 @@ simple and friendly
 | annotation | @annotation            |
 # Contents
 flowchart of processing mGroupy programs
-1. .grp file
-2. flex [Lexical Analysis](https://github.com/groupylang/mGroupy/wiki/Lexical-Analysis)
-3. bison [Syntax-Analysis](https://github.com/groupylang/mGroupy/wiki/Syntax-Analysis)
-4. main() []()
-5. LLVM [LLVM](https://github.com/groupylang/mGroupy/wiki/LLVM)
+(Intermediate Representation)
+(Abstract Syntax Tree)
+// .grp file
+1. [Bundler](https://github.com/groupylang/mGroupy/wiki/Introduction#Contents#Bundler)
+2. [Reformer](https://github.com/groupylang/mGroupy/wiki/Introduction#Contents#Reformer)
+3. [Runtime](https://github.com/groupylang/mGroupy/wiki/Introduction#Contents#Runtime)
+## Bundler
+| Content | Detail |
+|:-:|:-:|
+| [Lexical Analyzer](https://github.com/groupylang/mGroupy/wiki/Lexical-Analysis)* | `flex` |
+| [Syntax Analyzer](https://github.com/groupylang/mGroupy/wiki/Syntax-Analysis)* | `bison` | 
+| AST Builder*  | `IR = AST + namespace` |
+| Linker  | `embed standard library & resolve dependency` |
+## Reformer
+| Content | Detail |
+|:-:|:-:|
+| Static Analyzer  | `infer type & check error` |
+| Optimizer | `Optimize IR` |
+## Runtime
+| Content | Detail |
+|:-:|:-:|
+| Virtual Machine* | `interpret IR` |
+| [JIT compiler](https://github.com/groupylang/mGroupy/wiki/LLVM) | `compile IR Just In Time` |
+| Garbage Collector | `collect garbage & manage memory` |
+| Runtime Library | `start up mGroupy` |
