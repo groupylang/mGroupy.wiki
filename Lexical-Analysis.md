@@ -12,16 +12,29 @@ Documentation Comment
 ## 1st Group
 Users cannot use it.  
 
-| Kind          | Example            |  
-|:-------------:|:------------------:|  
-| Boolean       | `True`  `False`    |  
-| Free Variable | `_`                |  
-| Operators 0   | `+`  `-`  `*`  `/` |  
-| Operators 1   | `=`  `>`  `<`      |  
-| Operators 2   | `&`  `a`  `!`      |  
+| Kind | Example |  
+|:-:|:-:|  
+| T | `Nil` |  
+| Boolean       | `True`  `False` |  
+| Operators 0 | `+`  `-`  `*`  `/` |  
+| Operators 1 | `=`  `>`  `<` |  
+| Operators 2 | `and`  `or`  `not` |  
+| Operators 3 | `exist`  `all` |
+| Operators 4 | `->`  `=>` `,`  `$`  `@` |  
+| Operators 5 | `()`  `{}`  `[]` |  
+| Operators 6 | `address_of`  `value_of` |
+| Operators 7 | `""`  `''` |
 ## 2nd Group
 Users should not use it.  
-`^`  `%`  `.`  
+
+| Kind | Example |  
+|:-:|:-:|  
+| T | `free`  `child`  `parent` |  
+| Boolean | `Unknown` |  
+| Operators 0 | `%`  `^` |  
+| Operators 1 | `>=`  `<=` |  
+| Operators 2 | `xor` |  
+| Operators 8 | `.` |  
 # Identifiers
 Users should start names of identifiers with alphabets and can use alphabets, numbers and `_`.  
 # Literals
