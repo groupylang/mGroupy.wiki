@@ -22,6 +22,7 @@ flowchart of processing mGroupy programs
 1. [Bundler](https://github.com/groupylang/mGroupy/wiki/Introduction#Contents#Bundler)
 2. [Reformer](https://github.com/groupylang/mGroupy/wiki/Introduction#Contents#Reformer)
 3. [Runtime](https://github.com/groupylang/mGroupy/wiki/Introduction#Contents#Runtime)
+![](https://i.imgur.com/paMXhO4.png)  
 ## Bundler
 | Content | Detail |
 |:-:|:-:|
